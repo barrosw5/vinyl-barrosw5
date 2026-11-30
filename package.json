@@ -19,7 +19,7 @@
     "mpg123-decoder": "^1.0.3"
   },
   "devDependencies": {
-    "@types/node": "^22.0.0",
+    "@types/node": "^22.20.7",
     "@vercel/node": "^31.0.1",
     "tsx": "^4.19.0",
     "typescript": "^7.0.2"
